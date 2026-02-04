@@ -1,0 +1,32 @@
+#root {
+  margin: 16px;
+}
+
+ul {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+li {
+  list-style: none;
+  margin: 8px;
+  padding: 8px;
+  border: whitesmoke 3px solid;
+  border-radius: 8px;
+}
+
+button {
+  margin-top: 8px;
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+}
+
+.section-divider {
+  margin: 16px 0;
+  border: none;
+  border-top: 2px solid #e6e6e6;
+}
